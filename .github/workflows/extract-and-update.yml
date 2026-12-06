@@ -1,0 +1,132 @@
+name: Extract and Update Repository
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Find and safely extract ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mapfile -t ZIPS < <(
+            find . -maxdepth 1 -type f -iname '*.zip' -print
+          )
+
+          if [ "${#ZIPS[@]}" -eq 0 ]; then
+            echo "No ZIP file found. Nothing to extract."
+            exit 0
+          fi
+
+          if [ "${#ZIPS[@]}" -gt 1 ]; then
+            echo "Please upload only one ZIP file at a time."
+            exit 1
+          fi
+
+          ZIP_FILE="${ZIPS[0]}"
+
+          python3 - "$ZIP_FILE" <<'PY'
+          import sys
+          import zipfile
+          import pathlib
+          import shutil
+          import stat
+
+          archive = pathlib.Path(sys.argv[1])
+          root = pathlib.Path.cwd()
+
+          with zipfile.ZipFile(archive) as z:
+              files = []
+
+              for item in z.infolist():
+                  name = item.filename.replace("\\", "/")
+                  path = pathlib.PurePosixPath(name)
+
+                  if path.is_absolute() or ".." in path.parts:
+                      raise SystemExit(f"Unsafe ZIP path: {name}")
+
+                  if not path.parts or name.startswith("/"):
+                      raise SystemExit(f"Invalid ZIP path: {name}")
+
+                  mode = item.external_attr >> 16
+                  if stat.S_ISLNK(mode):
+                      raise SystemExit(f"Symbolic links are not allowed: {name}")
+
+                  if not item.is_dir():
+                      files.append((item, path))
+
+              if not files:
+                  raise SystemExit("The ZIP contains no files.")
+
+              # Remove one common outer folder when the whole
+              # archive is contained inside that folder.
+              first_parts = [p.parts[0] for _, p in files]
+              strip_folder = (
+                  len(set(first_parts)) == 1
+                  and all(len(p.parts) > 1 for _, p in files)
+              )
+
+              written = set()
+
+              for item, path in files:
+                  parts = path.parts[1:] if strip_folder else path.parts
+                  if not parts:
+                      continue
+
+                  relative = pathlib.Path(*parts)
+
+                  # Protect Git data and this extraction workflow.
+                  if relative.parts[0] == ".git":
+                      continue
+
+                  if str(relative) == ".github/workflows/extract-and-update.yml":
+                      continue
+
+                  if relative in written:
+                      raise SystemExit(f"Duplicate ZIP file path: {relative}")
+
+                  written.add(relative)
+                  destination = root / relative
+                  destination.parent.mkdir(parents=True, exist_ok=True)
+
+                  with z.open(item) as source, open(destination, "wb") as target:
+                      shutil.copyfileobj(source, target)
+
+                  print(f"Updated: {relative}")
+
+          print("ZIP extraction completed.")
+          PY
+
+          # Remove the processed ZIP from the repository.
+          rm -f "$ZIP_FILE"
+
+      - name: Commit and push updates
+        shell: bash
+        run: |
+          set -e
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No repository changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Extract ZIP and update repository"
+          git push
