@@ -1,0 +1,6 @@
+invoice_id,vendor,invoice_number,currency,net,tax,gross,po_number,test_condition
+I001,North Supplies,NS-101,USD,1000,100,1100,PO-1001,clean scan
+I002,Central Office,CO-220,EUR,500,0,500,PO-1002,no tax
+I003,North Supplies,NS-101,USD,1000,100,1100,PO-1001,duplicate invoice
+I004,South Services,SS-018,USD,800,80,900,PO-1004,arithmetic mismatch
+I005,Unknown Vendor,UV-009,GBP,250,0,250,,unknown vendor missing PO

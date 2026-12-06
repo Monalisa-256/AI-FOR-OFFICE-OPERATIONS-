@@ -1,0 +1,7 @@
+case_id,task_type,expected_result,model_a_result,model_b_result,severity,reviewer_notes
+C001,classification,,,,,
+C002,classification,,,,,
+C003,classification,,,,,
+C004,extraction,,,,,
+C005,grounded_qa,,,,,
+C006,tool_call,,,,,

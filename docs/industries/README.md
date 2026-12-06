@@ -1,0 +1,17 @@
+# Intensive Industry Guides
+
+- [Audit Risk Internal Controls](audit-risk-internal-controls.md)
+- [Construction](construction.md)
+- [Customer Service](customer-service.md)
+- [Education Research](education-research.md)
+- [Executive Management](executive-management.md)
+- [Finance Accounting](finance-accounting.md)
+- [Healthcare Administration](healthcare-administration.md)
+- [Hospitality](hospitality.md)
+- [Human Resources](human-resources.md)
+- [Legal Compliance](legal-compliance.md)
+- [Logistics Supply Chain](logistics-supply-chain.md)
+- [Manufacturing](manufacturing.md)
+- [Marketing Sales](marketing-sales.md)
+- [Procurement](procurement.md)
+- [Project Management](project-management.md)

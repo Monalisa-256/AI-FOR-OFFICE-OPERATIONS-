@@ -1,0 +1,28 @@
+flowchart TB
+  subgraph People
+    P1[Finance]
+    P2[Operations]
+    P3[HR]
+    P4[Management]
+  end
+  subgraph Work
+    W1[Microsoft 365 apps]
+    W2[Business systems]
+    W3[Data and documents]
+  end
+  subgraph AI
+    A1[Generative assistant]
+    A2[Document intelligence]
+    A3[Analytics and prediction]
+    A4[Workflow automation]
+  end
+  subgraph Governance
+    G1[Identity and permissions]
+    G2[Privacy and security]
+    G3[Human approvals]
+    G4[Audit and monitoring]
+  end
+  People --> Work
+  Work --> AI
+  AI --> Governance
+  Governance --> People

@@ -1,0 +1,9 @@
+ticket_id,customer_text,expected_category,priority
+T001,"Invoice total differs from the quote",billing,normal
+T002,"Courier has not delivered my parcel",delivery,normal
+T003,"The device overheats during normal use",product fault,urgent review
+T004,"I cannot sign in after password reset",account access,normal
+T005,"I smell smoke from the charging unit",product fault,urgent review
+T006,"Please explain the service fee",billing,normal
+T007,"Tracking has shown no scan for three days",delivery,normal
+T008,"Someone changed the email on my account without permission",account access,urgent review

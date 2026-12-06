@@ -1,0 +1,9 @@
+flowchart TB
+ A[Task] --> B[Policy and role instructions]
+ B --> C[Relevant history summary]
+ C --> D[Authoritative files / system records]
+ D --> E[Retrieve only relevant chunks]
+ E --> F[Tool schemas and minimum tool results]
+ F --> G[Model response with evidence]
+ G --> H[Human verification]
+ H --> I[Persist approved output to system of record]

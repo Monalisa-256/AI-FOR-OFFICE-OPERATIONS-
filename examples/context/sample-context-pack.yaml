@@ -1,0 +1,34 @@
+work_item: FIN-MONTH-END-2026-11
+purpose: Prepare a draft variance commentary for finance manager review
+owner: Finance Reporting Lead
+audience: Finance Manager
+jurisdiction: Uganda
+reporting_period: 2026-11
+currency: UGX
+sources:
+  - source_id: SRC-BUDGET-01
+    path: examples/datasets/finance-budget.csv
+    version: synthetic-training-data-v1
+    effective_date: 2026-12-06
+    classification: public-synthetic
+    role: training example only
+  - source_id: SRC-POLICY-01
+    path: approved-policy-library-placeholder
+    version: must-be-confirmed
+    classification: internal-or-higher
+    role: authoritative policy source if supplied and approved
+confirmed_facts:
+  - Use the formula actual_minus_budget for variance amount.
+assumptions: []
+constraints:
+  - Do not make journal entries.
+  - Do not infer variance causes without owner evidence.
+  - Do not expose confidential records to unapproved AI services.
+  - Require finance manager approval before use in a management report.
+output:
+  format: markdown-table-and-commentary
+  include_source_ids: true
+  include_missing_information: true
+review:
+  prepared_on: 2026-12-06
+  next_review: before each reporting cycle

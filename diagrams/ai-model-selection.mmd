@@ -1,0 +1,15 @@
+flowchart TD
+ A[Define task and risk] --> B{What is the core task?}
+ B -->|Draft or summarize| C[General LLM]
+ B -->|Find internal evidence| D[Search / RAG]
+ B -->|Extract fields| E[OCR / document model]
+ B -->|Classify records| F[Classifier / constrained LLM]
+ B -->|Forecast numeric values| G[Statistical model]
+ B -->|Optimize constrained plan| H[Optimization solver]
+ C --> I[Evaluate and human review]
+ D --> I
+ E --> I
+ F --> I
+ G --> I
+ H --> I
+ I --> J[Approved workflow]

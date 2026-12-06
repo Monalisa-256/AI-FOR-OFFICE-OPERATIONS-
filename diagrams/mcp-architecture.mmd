@@ -1,0 +1,9 @@
+flowchart LR
+ U[User] --> H[Host application]
+ H --> C[MCP client]
+ C <-->|Protocol messages| S[MCP server]
+ S --> API[Business API / data source]
+ H <--> M[Model]
+ H --> A[Approval / policy gate]
+ A --> C
+ S --> L[Audit log]

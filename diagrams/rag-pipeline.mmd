@@ -1,0 +1,11 @@
+flowchart TD
+ A[Approved source] --> B[Parse / OCR]
+ B --> C[Chunk and metadata]
+ C --> D[Embedding and index]
+ Q[Question] --> R[Query filters / rewrite]
+ R --> S[Hybrid retrieval]
+ D --> S
+ S --> T[Rerank]
+ T --> U[Grounded prompt]
+ U --> V[Answer and citations]
+ V --> W[Evaluate / human review]

@@ -1,0 +1,4 @@
+supplier,unit_price,quantity,delivery_days,warranty_months,payment_terms
+North,120,100,14,24,30 days
+Central,115,100,21,12,Advance
+South,122,100,10,36,30 days

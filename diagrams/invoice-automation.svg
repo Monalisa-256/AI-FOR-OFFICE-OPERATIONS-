@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Invoice automation with human approval</title><desc id="d">Invoice receipt leads to secure storage, extraction, validation, matching, approval and posting. Exceptions route to a reviewer.</desc>
+<rect width="1200" height="560" fill="#f8fafc"/><text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#172b4d">Invoice processing: controlled automation</text>
+<g font-family="Arial" text-anchor="middle" font-size="18" fill="#17365d">
+<g fill="#e8f1ff" stroke="#4779b8" stroke-width="2"><rect x="35" y="150" width="155" height="90" rx="14"/><rect x="225" y="150" width="155" height="90" rx="14"/><rect x="415" y="150" width="155" height="90" rx="14"/><rect x="605" y="150" width="155" height="90" rx="14"/><rect x="795" y="150" width="155" height="90" rx="14"/><rect x="985" y="150" width="180" height="90" rx="14"/></g>
+<text x="112" y="188">Invoice</text><text x="112" y="213">received</text><text x="302" y="188">Secure</text><text x="302" y="213">storage</text><text x="492" y="188">AI field</text><text x="492" y="213">extraction</text><text x="682" y="188">Validate</text><text x="682" y="213">and dedupe</text><text x="872" y="188">PO / receipt</text><text x="872" y="213">match</text><text x="1075" y="188">Authorized</text><text x="1075" y="213">approval</text>
+<g stroke="#53657d" stroke-width="4" fill="none"><path d="M190 195 H220 M380 195 H410 M570 195 H600 M760 195 H790 M950 195 H980"/></g><g fill="#53657d"><path d="M213 187 l12 8 -12 8z"/><path d="M403 187 l12 8 -12 8z"/><path d="M593 187 l12 8 -12 8z"/><path d="M783 187 l12 8 -12 8z"/><path d="M973 187 l12 8 -12 8z"/></g>
+<rect x="435" y="365" width="330" height="100" rx="14" fill="#fff3df" stroke="#d28a2f" stroke-width="2"/><text x="600" y="405" fill="#75460d">Exception review</text><text x="600" y="433" fill="#75460d">Low confidence / mismatch</text>
+<path d="M682 240 V315 H600 V360" stroke="#d28a2f" stroke-width="4" fill="none"/><path d="M592 350 l8 14 8 -14" fill="#d28a2f"/>
+<text x="600" y="515" font-size="19" fill="#334155">Posting occurs only after the required human approval and system controls.</text>
+</g></svg>

@@ -1,0 +1,4 @@
+sku,on_hand,average_weekly_demand,lead_time_weeks
+A100,120,40,2
+B200,50,35,2
+C300,300,25,4

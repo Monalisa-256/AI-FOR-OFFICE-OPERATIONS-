@@ -1,0 +1,14 @@
+sequenceDiagram
+ participant U as User
+ participant A as Agent / model
+ participant P as Policy engine
+ participant T as Tool / system
+ U->>A: Request action
+ A->>T: Propose tool call
+ T-->>P: Action + identity + scope
+ P->>P: Validate authorization and risk
+ P-->>U: Approval request if required
+ U-->>P: Approve or reject
+ P->>T: Execute authorized operation
+ T-->>A: Result
+ A-->>U: Report result and evidence

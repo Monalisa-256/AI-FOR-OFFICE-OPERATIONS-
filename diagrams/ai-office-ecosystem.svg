@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+<title id="t">AI-enabled office ecosystem</title><desc id="d">People and departments use workplace applications and business systems, supported by AI capabilities and governed by security, privacy, approvals and monitoring.</desc>
+<rect width="1200" height="680" fill="#f7f9fc"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#172b4d">AI-enabled office ecosystem</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="70" y="130" width="230" height="390" rx="20" fill="#e8f1ff" stroke="#4779b8" stroke-width="3"/>
+<text x="185" y="175" font-size="24" font-weight="700" fill="#17365d">People</text>
+<text x="185" y="235" font-size="19" fill="#17365d">Finance</text><text x="185" y="290" font-size="19" fill="#17365d">Operations</text><text x="185" y="345" font-size="19" fill="#17365d">HR</text><text x="185" y="400" font-size="19" fill="#17365d">Management</text>
+<rect x="355" y="130" width="230" height="390" rx="20" fill="#e9f7f0" stroke="#3b9870" stroke-width="3"/>
+<text x="470" y="175" font-size="24" font-weight="700" fill="#14543d">Work systems</text>
+<text x="470" y="235" font-size="19" fill="#14543d">Word / Excel</text><text x="470" y="290" font-size="19" fill="#14543d">Outlook / Teams</text><text x="470" y="345" font-size="19" fill="#14543d">ERP / CRM</text><text x="470" y="400" font-size="19" fill="#14543d">Data / documents</text>
+<rect x="640" y="130" width="230" height="390" rx="20" fill="#fff3df" stroke="#d28a2f" stroke-width="3"/>
+<text x="755" y="175" font-size="24" font-weight="700" fill="#75460d">AI capabilities</text>
+<text x="755" y="235" font-size="19" fill="#75460d">Generative AI</text><text x="755" y="290" font-size="19" fill="#75460d">Document extraction</text><text x="755" y="345" font-size="19" fill="#75460d">Analytics</text><text x="755" y="400" font-size="19" fill="#75460d">Automation</text>
+<rect x="925" y="130" width="230" height="390" rx="20" fill="#f2eaff" stroke="#8860b8" stroke-width="3"/>
+<text x="1040" y="175" font-size="24" font-weight="700" fill="#4d2e75">Governance</text>
+<text x="1040" y="235" font-size="19" fill="#4d2e75">Identity</text><text x="1040" y="290" font-size="19" fill="#4d2e75">Privacy</text><text x="1040" y="345" font-size="19" fill="#4d2e75">Human approval</text><text x="1040" y="400" font-size="19" fill="#4d2e75">Audit / monitoring</text>
+<g stroke="#53657d" stroke-width="5" fill="none"><path d="M300 325 H350"/><path d="M585 325 H635"/><path d="M870 325 H920"/></g>
+<g fill="#53657d"><path d="M342 315 l14 10 -14 10z"/><path d="M627 315 l14 10 -14 10z"/><path d="M912 315 l14 10 -14 10z"/></g>
+<text x="600" y="600" font-size="21" fill="#334155">AI assists work; accountable people remain responsible for decisions.</text>
+</g></svg>
