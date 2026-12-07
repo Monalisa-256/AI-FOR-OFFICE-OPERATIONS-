@@ -4,7 +4,7 @@
 
 **Edition:** 2.0 \| UAE professional field edition\
 **Format:** Single, self-contained Markdown file; diagrams and illustrations embedded\
-**Research cut-off:** 7 December 2026\
+**Research cut-off: December 2026 \
 **Audience:** Logistics professionals, freight forwarders, customs
 clearance teams, transport operators, warehouse teams, supply chain
 planners, procurement, finance, customer service, HSE, managers,
